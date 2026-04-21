@@ -1,0 +1,10 @@
+Pregunta 5 – Algoritmo para compartir información confiable en internet:
+
+1. Buscar la información en más de una fuente (no quedarse solo con el primer resultado).
+2. Revisar la fuente: ver si el sitio web es conocido, si tiene fecha reciente y si el autor es confiable.
+3. Confirmar la noticia con medios oficiales o verificadores de datos (como ColombiaCheck o AFP Factual).
+4. Leer todo el contenido, no solo el título, porque los títulos a veces exageran.
+5. Si la información es cierta y útil, compartirla agregando la fuente original para que otros también puedan verificar.
+6. Si hay duda o la información es falsa, NO compartirla y, si es posible, reportarla como engañosa.
+7. Antes de reenviar por WhatsApp o redes, preguntarse: "¿Esta información puede hacer daño a alguien si es falsa?".
+8. Invitar a otros a también verificar antes de compartir, así creamos una cadena de confianza.
